@@ -15,7 +15,7 @@ from articles import ARTICLES, SOURCES
 ROOT = Path(__file__).resolve().parent
 OUT = ROOT / "dist"
 SITE = "https://energi.vijeron.com"
-TODAY = date(2026, 10, 9).isoformat()
+TODAY = date(2026, 11, 28).isoformat()
 
 T = {
     "id": {
@@ -27,7 +27,7 @@ T = {
         "start": "Mulai dari watt dan kWh", "try_tools": "Coba kalkulator", "hero_small": "Laboratorium literasi listrik rumah · Vijeron",
         "hero_note_title": "Satu angka bukan seluruh tagihan", "hero_note": "Biaya nyata dapat mencakup tarif bertingkat, pajak, biaya tetap, dan kebiasaan pemakaian yang berubah. Kami tidak menerbitkan tarif otomatis yang berisiko kedaluwarsa.",
         "step_title": "Tiga langkah yang dapat diuji", "step1": "Baca angka pada label atau meter, lalu catat sumbernya.", "step2": "Masukkan jam dan hari yang sesuai dengan pemakaian Anda.", "step3": "Bandingkan perkiraan dengan kWh pada tagihan yang periodenya sama.",
-        "guide_title": "Panduan dari dasar sampai keputusan", "guide_intro": "Sepuluh bacaan pendek disusun sebagai jalur belajar. Setiap halaman memiliki contoh, kekeliruan yang perlu dihindari, dan tautan ke sumber primer.",
+        "guide_title": "Panduan dari dasar sampai keputusan", "guide_intro": "Sebelas bacaan pendek disusun sebagai jalur belajar. Setiap halaman memiliki contoh, kekeliruan yang perlu dihindari, dan tautan ke sumber primer.",
         "tool_title": "Dua alat dengan rumus terbuka", "tool_intro": "Perhitungan berlangsung di peramban Anda. Angka yang dimasukkan tidak dikirim ke server kami.",
         "tool_usage": "Perkiraan pemakaian perangkat", "tool_usage_desc": "Ubah watt, jam, hari, dan jumlah perangkat menjadi kWh. Tambahkan tarif sendiri bila ingin perkiraan biaya energi.",
         "tool_compare": "Bandingkan dua pilihan", "tool_compare_desc": "Lihat selisih kWh dua perangkat pada jadwal yang sama. Cocok untuk membandingkan lampu dengan keluaran cahaya yang setara.",
@@ -37,7 +37,7 @@ T = {
         "about_title": "Tentang Energi Sehari-hari", "about_desc": "Proyek literasi energi rumah dari Vijeron dengan contoh orisinal, sumber terbuka, dan alat yang transparan.",
         "privacy_title": "Kebijakan privasi", "privacy_desc": "Informasi data yang dipakai oleh kalkulator, analitik, dan iklan di Energi Sehari-hari.",
         "footer": "Panduan literasi energi rumah dari Vijeron. Bukan penyedia listrik, auditor bersertifikat, atau penjual perangkat.",
-        "privacy": "Privasi", "contact": "Kontak", "skip": "Lewati ke isi", "updated": "Diperbarui 9 Oktober 2026",
+        "privacy": "Privasi", "contact": "Kontak", "skip": "Lewati ke isi", "updated": "Diperbarui 28 November 2026",
         "usage_title": "Hitung kWh dari satu jenis perangkat", "usage_desc": "Masukkan daya listrik masuk dan jadwal pemakaian. Untuk perangkat yang daya masuknya berubah, gunakan hasil ini sebagai ilustrasi, lalu periksa label energi atau ukur kWh nyata.",
         "compare_title": "Bandingkan energi dua perangkat", "compare_desc": "Gunakan dua pilihan yang memberikan fungsi setara pada jam dan hari yang sama. Selisih biaya hanyalah perkiraan berdasarkan tarif yang Anda masukkan.",
         "power": "Daya masuk (W)", "power_a": "Daya pilihan A (W)", "power_b": "Daya pilihan B (W)", "hours": "Jam pemakaian per hari", "days": "Hari pemakaian dalam periode", "quantity": "Jumlah unit", "rate": "Tarif per kWh (opsional)", "currency": "Mata uang (opsional)",
@@ -53,7 +53,7 @@ T = {
         "start": "Start with watts and kWh", "try_tools": "Try the calculators", "hero_small": "A household electricity literacy lab · Vijeron",
         "hero_note_title": "One number is not your whole bill", "hero_note": "Actual costs may include tiered rates, taxes, fixed charges, and changing habits. We do not publish an automatic electricity rate that could become outdated.",
         "step_title": "Three steps you can check", "step1": "Read a label or meter and record where the number came from.", "step2": "Enter hours and days that match your own use.", "step3": "Compare the estimate with billed kWh over a matching period.",
-        "guide_title": "Guides from first principles to decisions", "guide_intro": "Ten short readings form a learning path. Each page includes a worked example, a common pitfall, and links to primary sources.",
+        "guide_title": "Guides from first principles to decisions", "guide_intro": "Eleven short readings form a learning path. Each page includes a worked example, a common pitfall, and links to primary sources.",
         "tool_title": "Two tools with open formulas", "tool_intro": "Calculations run in your browser. Your inputs are not sent to our server.",
         "tool_usage": "Estimate an appliance's use", "tool_usage_desc": "Turn watts, hours, days, and quantity into kWh. Enter your own rate if you want an estimated energy charge.",
         "tool_compare": "Compare two options", "tool_compare_desc": "See the kWh difference between two appliances on the same schedule. Useful for lamps with comparable light output.",
@@ -63,7 +63,7 @@ T = {
         "about_title": "About Everyday Energy", "about_desc": "A Vijeron household energy literacy project with original examples, open sources, and transparent tools.",
         "privacy_title": "Privacy policy", "privacy_desc": "How Everyday Energy handles calculator inputs, analytics, and advertising.",
         "footer": "A Vijeron household energy guide. We are not an electricity provider, certified auditor, or appliance seller.",
-        "privacy": "Privacy", "contact": "Contact", "skip": "Skip to content", "updated": "Updated 9 October 2026",
+        "privacy": "Privacy", "contact": "Contact", "skip": "Skip to content", "updated": "Updated 28 November 2026",
         "usage_title": "Estimate kWh for one type of appliance", "usage_desc": "Enter electrical input power and your usage schedule. For variable-power devices, treat this as an illustration, then check an energy label or measure actual kWh.",
         "compare_title": "Compare the energy use of two devices", "compare_desc": "Choose options delivering comparable service on the same schedule. Any cost difference is only an estimate based on the rate you enter.",
         "power": "Input power (W)", "power_a": "Option A input power (W)", "power_b": "Option B input power (W)", "hours": "Hours per day", "days": "Days used in the period", "quantity": "Number of units", "rate": "Rate per kWh (optional)", "currency": "Currency (optional)",
@@ -111,16 +111,14 @@ def head(lang: str, path: str, title: str, description: str, kind: str = "WebPag
     tags = (
         "<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}"
         "gtag('consent','default',{ad_storage:'denied',analytics_storage:'denied',ad_user_data:'denied',ad_personalization:'denied',wait_for_update:500});</script>"
-        "<script async src='https://fundingchoicesmessages.google.com/i/pub-6180580801533680?ers=1'></script>"
         "<script async src='https://www.googletagmanager.com/gtag/js?id=G-79X7K7H4MJ'></script>"
         "<script>gtag('js',new Date());gtag('config','G-79X7K7H4MJ');</script>"
-        "<script async crossorigin='anonymous' src='https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-6180580801533680'></script>"
     ) if ads else ""
     alternates = "".join(f"<link rel='alternate' hreflang='{code}' href='{esc(SITE + local_path(code, path))}'>" for code in ("id", "en"))
     alternates += f"<link rel='alternate' hreflang='x-default' href='{esc(SITE + local_path('id', path))}'>"
     return (
         "<!doctype html><html lang='" + lang + "'><head><meta charset='utf-8'><meta name='viewport' content='width=device-width,initial-scale=1'>"
-        + ("<meta name='google-adsense-account' content='ca-pub-6180580801533680'>" if ads else "")
+        + ""
         + f"<title>{esc(title)} | Vijeron</title><meta name='description' content='{esc(description)}'>"
         + f"<link rel='canonical' href='{esc(url)}'>{alternates}"
         + f"<meta property='og:type' content='{'article' if kind == 'Article' else 'website'}'><meta property='og:title' content='{esc(title)} | Vijeron'>"
@@ -170,7 +168,7 @@ def finish(lang: str, script: bool = False) -> str:
 def article_card(lang: str, article: dict, number: int) -> str:
     item = article[lang]
     url = local_path(lang, f"panduan/{article['slug']}/")
-    return f"<article class='article-card'><span class='card-number'>{number:02d} / 10</span><h3><a href='{url}'>{esc(item['title'])}</a></h3><p>{esc(item['summary'])}</p><a class='text-link' href='{url}'>{esc(T[lang]['learn_more'])} <span aria-hidden='true'>↗</span></a></article>"
+    return f"<article class='article-card'><span class='card-number'>{number:02d} / {len(ARTICLES):02d}</span><h3><a href='{url}'>{esc(item['title'])}</a></h3><p>{esc(item['summary'])}</p><a class='text-link' href='{url}'>{esc(T[lang]['learn_more'])} <span aria-hidden='true'>↗</span></a></article>"
 
 
 def home(lang: str) -> None:
@@ -204,7 +202,7 @@ def guide(lang: str, article: dict, index: int) -> None:
     next_article = ARTICLES[(index + 1) % len(ARTICLES)]
     body = (
         f"<main id='main' class='wrap article-layout'><article><nav class='crumb'><a href='{local_path(lang)}'>{esc(t['breadcrumb_home'])}</a><span>/</span>{esc(t['guide_label'])} {index+1:02d}</nav>"
-        f"<header class='article-header'><p class='eyebrow'>{esc(t['guide_label'])} {index+1:02d} / 10</p><h1>{esc(item['title'])}</h1><p class='lead'>{esc(item['summary'])}</p><p class='byline'>Vijeron · {esc(t['updated'])}</p></header>"
+        f"<header class='article-header'><p class='eyebrow'>{esc(t['guide_label'])} {index+1:02d} / {len(ARTICLES):02d}</p><h1>{esc(item['title'])}</h1><p class='lead'>{esc(item['summary'])}</p><p class='byline'>Vijeron · {esc(t['updated'])}</p></header>"
         f"<div class='prose'>{sections}<aside class='example'><span class='eyebrow'>{esc(t['worked'])}</span><p>{esc(item['example'])}</p></aside>"
         f"<aside class='mistake'><strong>{esc(t['mistake'])}</strong><p>{esc(item['pitfall'])}</p></aside>"
         f"<section class='references'><h2>{esc(t['references'])}</h2>{source_links(article['sources'])}</section></div>"
@@ -252,19 +250,19 @@ def info_page(lang: str, kind: str) -> None:
                 ("Rumus / Formula", "Energi perkiraan = watt × jam pemakaian per hari × hari × jumlah unit ÷ 1.000. Hasilnya kWh bila daya dianggap tetap. Selisih dua pilihan dihitung B − A pada jam, hari, dan jumlah unit yang sama." if lang == "id" else "Estimated energy = watts × hours per day × days × units ÷ 1,000. This gives kWh when power is assumed steady. Two options are compared as B − A on the same schedule and quantity."),
                 ("Tarif dan tagihan / Rate and bill", "Biaya energi perkiraan = kWh × tarif per kWh yang Anda masukkan. Kami tidak mengisi tarif nasional otomatis. Pajak, biaya tetap, tarif bertingkat, subsidi, dan ketentuan penyedia tidak dimodelkan." if lang == "id" else "Estimated energy charge = kWh × the rate you enter. We do not insert an automatic national rate. Taxes, fixed charges, tiers, subsidies, and provider rules are not modeled."),
                 ("Batas / Limits", "Daya dari label mungkin tidak sama dengan rata-rata nyata. Pendingin, pemanas, dan perangkat bermode siaga dapat berubah dayanya. Ukur kWh nyata selama periode yang mewakili kebiasaan Anda untuk keputusan penting. Contoh di situs ini dibuat untuk menjelaskan rumus, bukan hasil uji produk." if lang == "id" else "Rated power may differ from real average draw. Cooling, heating, and standby devices can vary their power. Measure actual kWh over a representative period for important decisions. The site's examples explain arithmetic; they are not product test results."),
-                ("Proses editorial / Editorial process", "Panduan dan contoh ditulis khusus untuk Vijeron pada 9 Oktober 2026. Sumber primer di bawah dipakai untuk memeriksa definisi dan batas metode. Kami tidak menyalin artikel, foto, tabel tarif, atau hasil pengujian milik sumber tersebut." if lang == "id" else "These guides and examples were written for Vijeron on 9 October 2026. The primary sources below check definitions and methodological limits. We do not republish their articles, images, rate tables, or test results."),
+                ("Proses editorial / Editorial process", "Panduan dan contoh ditulis khusus untuk Vijeron dan diperbarui pada 28 November 2026. Sumber primer di bawah dipakai untuk memeriksa definisi dan batas metode. Kami tidak menyalin artikel, foto, tabel tarif, atau hasil pengujian milik sumber tersebut." if lang == "id" else "These guides and examples were written for Vijeron and updated on 28 November 2026. The primary sources below check definitions and methodological limits. We do not republish their articles, images, rate tables, or test results."),
             ]),
         "tentang": (t["about_title"], t["about_desc"],
             [
                 ("Tujuan / Purpose", "Energi Sehari-hari membantu pembaca mengubah angka daya menjadi perkiraan energi yang dapat dihitung ulang. Panduan disusun sebagai bahan literasi umum, bukan audit teknis rumah tertentu atau rekomendasi pembelian." if lang == "id" else "Everyday Energy helps readers turn power figures into energy estimates they can reproduce. It is a general literacy project, not a technical audit of a particular home or a product recommendation."),
                 ("Siapa yang menerbitkan / Publisher", "Situs ini diterbitkan oleh Vijeron sebagai bagian dari katalog alat dan panduan di www.vijeron.com. Tidak ada afiliasi dengan lembaga sumber yang ditautkan. Koreksi dapat dikirim melalui halaman kontak Vijeron dengan URL dan penjelasan bagian yang perlu diperiksa." if lang == "id" else "Vijeron publishes this site as part of its guide and tool catalog at www.vijeron.com. Linked source organizations are not affiliated with us. Send corrections through the Vijeron contact page with the URL and the passage to review."),
-                ("Iklan / Advertising", "Kami memasang kode Google AdSense pada halaman konten; penayangan bergantung pada persetujuan akun dan pilihan privasi. Iklan tidak menentukan rumus, contoh, atau kesimpulan editorial. Tidak ada tautan afiliasi produk pada peluncuran ini." if lang == "id" else "Google AdSense code is present on content pages; ad serving depends on account approval and privacy choices. Ads do not determine formulas, examples, or editorial conclusions. This launch has no product affiliate links."),
+                ("Iklan / Advertising", "Situs dapat menampilkan iklan melalui skrip Vijeron. Iklan tidak menentukan rumus, contoh, atau kesimpulan editorial." if lang == "id" else "The site may display ads through the Vijeron script. Ads do not determine formulas, examples, or editorial conclusions."),
             ]),
         "privasi": (t["privacy_title"], t["privacy_desc"],
             [
                 ("Masukan kalkulator / Calculator inputs", "Watt, jam, hari, jumlah perangkat, tarif, dan mata uang diproses di peramban Anda. Situs ini tidak mengirim, menyimpan, atau mencatat nilai yang Anda masukkan pada server Vijeron." if lang == "id" else "Watts, hours, days, units, rate, and currency are processed in your browser. This site does not transmit, store, or log your entered values on a Vijeron server."),
                 ("Analitik / Analytics", "Google Analytics 4 dipakai untuk mengukur kunjungan dan peristiwa pemakaian alat. Peristiwa mencatat nama alat dan bahasa halaman, tanpa angka masukan atau hasil. Ketersediaan analitik bergantung pada pilihan persetujuan yang berlaku." if lang == "id" else "Google Analytics 4 measures visits and tool-use events. Events include the tool name and page language, not inputs or results. Analytics availability depends on applicable consent choices."),
-                ("Iklan dan persetujuan / Ads and consent", "Kode Google AdSense dan Google Funding Choices dapat dimuat pada halaman konten. Penyimpanan iklan, personalisasi iklan, dan analitik dimulai dalam keadaan ditolak sampai pilihan persetujuan yang berlaku diperoleh. Google dapat memproses data sesuai kebijakan layanannya; baca pesan persetujuan saat muncul." if lang == "id" else "Google AdSense and Google Funding Choices code may load on content pages. Ad storage, ad personalization, and analytics storage start denied until an applicable consent choice is obtained. Google may process data under its policies; review the consent message when presented."),
+                ("Iklan dan persetujuan / Ads and consent", "Situs dapat memuat iklan melalui skrip Vijeron dan menggunakan Google Analytics. Periksa kebijakan privasi layanan terkait serta pilihan persetujuan yang tersedia di peramban Anda." if lang == "id" else "The site may load ads through the Vijeron script and uses Google Analytics. Review the relevant providers' privacy policies and consent choices available in your browser."),
                 ("Kontak / Contact", "Untuk pertanyaan privasi atau koreksi, gunakan halaman kontak di portal Vijeron. Jangan mengirim rincian tagihan atau data pribadi yang tidak diperlukan." if lang == "id" else "For privacy questions or corrections, use the Vijeron portal contact page. Do not send unnecessary bill details or personal information."),
             ]),
     }
@@ -295,7 +293,7 @@ def main() -> None:
             info_page(lang, kind)
     write("404.html", "<!doctype html><html lang='id'><meta charset='utf-8'><title>Halaman tidak ditemukan | Vijeron</title><link rel='stylesheet' href='/assets/site.css'><main class='wrap info-page'><h1>Halaman tidak ditemukan</h1><p>Periksa alamat atau kembali ke <a href='/'>Energi Sehari-hari</a>.</p></main></html>")
     write("robots.txt", "User-agent: *\nAllow: /\nSitemap: https://energi.vijeron.com/sitemap.xml\n")
-    write("ads.txt", "google.com, pub-6180580801533680, DIRECT, f08c47fec0942fa0\n")
+    write("ads.txt", "")
     write("_headers", "/*\n  X-Content-Type-Options: nosniff\n  Referrer-Policy: strict-origin-when-cross-origin\n  X-Frame-Options: SAMEORIGIN\n  Permissions-Policy: camera=(), microphone=(), geolocation=()\n  Cache-Control: public, max-age=0, must-revalidate\n\n/assets/*\n  Cache-Control: public, max-age=3600, must-revalidate\n\n/sitemap.xml\n  Content-Type: application/xml; charset=utf-8\n\n/ads.txt\n  Content-Type: text/plain; charset=utf-8\n")
     root = Element("urlset", xmlns="http://www.sitemaps.org/schemas/sitemap/0.9")
     for url, priority in URLS:

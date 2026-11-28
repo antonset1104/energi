@@ -261,6 +261,32 @@ ARTICLES = [
         },
         "sources": ["aus", "lighting"],
     },
+    {
+        "slug": "ukur-kwh-perangkat",
+        "id": {
+            "title": "Mengukur kWh perangkat dengan meter colokan",
+            "summary": "Rancang pengukuran yang dapat diulang, lalu bedakan angka watt sesaat dari energi selama beberapa hari.",
+            "sections": [
+                ("Tentukan pertanyaannya", "Catat perangkat dan mode yang ingin diperiksa: aktif, siaga, atau satu siklus pemakaian. Periksa kemampuan meter colokan dan petunjuk keselamatan produsen sebelum menghubungkannya. Jangan gunakan alat ukur di luar batas arus atau daya yang dinyatakan. Untuk instalasi permanen, mintalah bantuan tenaga yang kompeten."),
+                ("Ukur energi selama periode yang mewakili", "Catat angka kWh awal dan akhir serta waktu mulai dan selesai. Pengurangan kedua bacaan adalah energi yang terpakai dalam periode tersebut. Untuk perangkat yang dayanya berubah, pengukuran beberapa hari yang mewakili kebiasaan lebih berguna daripada satu angka watt sesaat. Catat perubahan setelan atau pola pemakaian agar hasilnya dapat ditafsirkan."),
+                ("Bandingkan dengan batas yang tepat", "Bagi selisih kWh dengan jumlah hari bila ingin membandingkan dua periode yang panjangnya berbeda. Jangan menganggap hasil satu perangkat sebagai total rumah. Jika ingin memperkirakan biaya energi, gunakan tarif yang benar untuk periode itu dan pisahkan pajak serta biaya tetap. Ulangi pengukuran saat musim, beban, atau kebiasaan berubah."),
+            ],
+            "example": "Contoh ilustratif: meter menunjukkan 12,4 kWh sebelum dan 15,1 kWh sesudah tiga hari. Perangkat menggunakan 2,7 kWh, atau rata-rata 0,9 kWh per hari pada kondisi pengukuran itu.",
+            "pitfall": "Kesalahan umum: mengalikan satu pembacaan watt sesaat dengan 24 jam untuk perangkat yang dayanya bersiklus.",
+        },
+        "en": {
+            "title": "Measure an appliance's kWh with a plug-in meter",
+            "summary": "Plan a repeatable measurement and distinguish momentary watts from energy used over several days.",
+            "sections": [
+                ("Define the question", "Record the device and operating mode you want to examine: active, standby, or one usage cycle. Check the plug-in meter's rating and the manufacturer's safety instructions before connecting it. Never exceed its stated current or power limits. Seek qualified help for fixed electrical installations."),
+                ("Measure energy over a representative period", "Record the starting and ending kWh readings and the start and end times. The difference between the readings is energy used during that period. For a variable-power device, several days reflecting normal use tell you more than one momentary watt reading. Note changes to settings or usage so the result remains interpretable."),
+                ("Compare like periods", "Divide the kWh difference by the number of days if you need to compare periods of different lengths. Do not mistake one appliance's reading for whole-home use. To estimate an energy charge, use the applicable rate for that period and keep taxes and fixed fees separate. Repeat the measurement when season, load, or habits change."),
+            ],
+            "example": "Illustration: the meter reads 12.4 kWh before and 15.1 kWh after three days. The appliance used 2.7 kWh, averaging 0.9 kWh per day under those conditions.",
+            "pitfall": "Common error: multiplying a single momentary watt reading by 24 hours for a cycling appliance.",
+        },
+        "sources": ["eia", "standby"],
+    },
 ]
 
 SOURCES = {

@@ -4,10 +4,10 @@ An original, bilingual (Indonesian and English) household electricity literacy s
 
 ## What ships
 
-- Ten original guides in each language, each with a worked example, a limitation, and primary-source links.
+- Eleven original guides in each language, each with a worked example, a limitation, and primary-source links.
 - Two browser-only tools: appliance kWh and same-schedule comparison. Users enter their own electricity rate; the tools do not fetch tariffs or transmit inputs.
 - Static, crawlable HTML; per-page canonicals, language alternates, descriptions, Article/WebPage JSON-LD, sitemap, robots.txt, and ads.txt.
-- GA4 `G-79X7K7H4MJ` and AdSense publisher `ca-pub-6180580801533680` tags on content pages. Consent defaults denied; the Google Funding Choices message script is included. Ad serving depends on account approval and applicable user consent.
+- GA4 `G-79X7K7H4MJ` and the shared Vijeron advertising loader on content pages. Consent defaults denied. Ad serving depends on provider approval and applicable user consent.
 
 ## Build
 
