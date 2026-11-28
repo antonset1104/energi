@@ -316,6 +316,33 @@ ARTICLES.append({
     "sources": ["eia", "efficiency"],
 })
 
+ARTICLES.append({
+    "slug": "biaya-isi-daya-mobil-listrik",
+    "id": {
+        "title": "Menghitung biaya isi daya mobil listrik di rumah",
+        "summary": "Gunakan konsumsi kWh dan tarif listrik Anda sendiri untuk memperkirakan biaya, lalu bedakan energi baterai dari energi yang tercatat meter.",
+        "sections": [
+            ("Mulai dari konsumsi dan jarak", "Jika kendaraan mencantumkan konsumsi kWh per 100 km, kalikan angka itu dengan jarak perjalanan lalu bagi 100. Hasilnya memperkirakan energi untuk berkendara pada kondisi pengujian tersebut. Angka nyata dapat berubah karena kecepatan, cuaca, medan, dan penggunaan pendingin udara. Jangan menganggap kapasitas baterai sama dengan energi yang dipakai pada setiap pengisian."),
+            ("Hitung biaya dengan tarif yang relevan", "Kalikan kWh dengan tarif per kWh pada periode pengisian. Jika tarif berubah menurut waktu, pisahkan energi pada setiap periode tarif dan jumlahkan biayanya. Biaya tetap, pajak, biaya layanan, dan perubahan golongan tarif perlu dibaca dari tagihan sendiri. Jangan memakai tarif dari negara lain untuk memperkirakan tagihan rumah Anda."),
+            ("Bedakan perkiraan kendaraan dan bacaan meter", "Energi yang terukur pada meter rumah dapat berbeda dari perubahan energi yang dilaporkan baterai karena proses pengisian menggunakan listrik tambahan. Untuk mengetahui biaya rumah tangga, utamakan kWh yang tercatat pada meter atau pengukur pengisian yang sesuai. Bandingkan periode sebelum dan sesudah dengan pemakaian rumah lain yang serupa."),
+        ],
+        "example": "Contoh ilustratif: konsumsi 18 kWh per 100 km untuk perjalanan 150 km menghasilkan 27 kWh energi berkendara. Jika pengisian tercatat 30 kWh pada meter dan tarif masukan Anda Rp1.500/kWh, biaya energi pengisian adalah 30 × Rp1.500 = Rp45.000. Angka 30 kWh adalah asumsi contoh, bukan efisiensi suatu model kendaraan.",
+        "pitfall": "Jangan membagi biaya listrik seluruh rumah dengan jarak kendaraan tanpa memisahkan penggunaan perangkat lain dan periode tarif.",
+    },
+    "en": {
+        "title": "Estimate the cost of charging an electric car at home",
+        "summary": "Use energy consumption and your own electricity rate, then distinguish battery energy from electricity recorded at the meter.",
+        "sections": [
+            ("Start with energy use and distance", "If a vehicle reports kWh per 100 km, multiply that figure by the planned distance and divide by 100. The result estimates driving energy under the stated test conditions. Actual use can vary with speed, weather, terrain and climate control. Battery capacity is not the amount consumed in every charging session."),
+            ("Apply the rate that actually applies", "Multiply kWh by the electricity price per kWh during charging. Where rates change by time of day, calculate each rate period separately and add the results. Fixed charges, taxes, service fees and tariff tiers require a separate look at your own bill. A rate published for another country will not predict your household bill."),
+            ("Separate vehicle estimates from meter readings", "Electricity recorded by the household meter can differ from the battery's reported change because charging also uses energy outside the battery. For a household cost estimate, prefer kWh from the meter or a suitable charger measurement. Compare periods with similar use of other household appliances."),
+        ],
+        "example": "Illustration: 18 kWh per 100 km over 150 km gives 27 kWh of estimated driving energy. If the meter records an assumed 30 kWh for charging and your entered rate is 0.15 currency units per kWh, energy costs 30 × 0.15 = 4.50 currency units. The 30 kWh input is illustrative, not a measured charging efficiency for any vehicle.",
+        "pitfall": "Do not divide a whole-house electricity bill by vehicle distance without separating other household use and applicable rate periods.",
+    },
+    "sources": ["afdc_ev", "fueleconomy_ev"],
+})
+
 SOURCES = {
     "eia": ("U.S. Energy Information Administration — Measuring electricity", "https://www.eia.gov/energyexplained/electricity/measuring-electricity.php"),
     "nist": ("NIST — Conversion factors for energy units", "https://www.nist.gov/pml/special-publication-811/nist-guide-si-appendix-b-conversion-factors/nist-guide-si-appendix-b9"),
@@ -323,4 +350,6 @@ SOURCES = {
     "lighting": ("U.S. Department of Energy — Consumer guide to efficient lighting", "https://www.energy.gov/sites/default/files/2021-08/ES-EE%20Lighting_080921_0.pdf"),
     "aus": ("Australian Government — Energy ratings and running costs", "https://www.energy.gov.au/households/energy-rating"),
     "efficiency": ("U.S. Department of Energy — Why energy efficiency matters", "https://www.energy.gov/energysaver/why-energy-efficiency-matters"),
+    "afdc_ev": ("U.S. Department of Energy — Charging electric vehicles at home", "https://afdc.energy.gov/fuels/electricity-charging-home"),
+    "fueleconomy_ev": ("U.S. Department of Energy — Electric charging and home costs", "https://fueleconomy.gov/feg/charging.shtml"),
 }

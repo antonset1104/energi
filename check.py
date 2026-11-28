@@ -40,7 +40,8 @@ def local_target(href: str) -> Path | None:
 
 def check() -> None:
     pages = sorted(ROOT.rglob("*.html"))
-    assert len(pages) == 37, f"expected 36 public pages and 404, got {len(pages)}"
+    expected_public = 2 * len(ARTICLES) + 12
+    assert len(pages) == expected_public + 1, f"expected {expected_public} public pages and 404, got {len(pages)}"
     for file in pages:
         raw = file.read_text(encoding="utf-8")
         if file.name == "404.html":
@@ -72,8 +73,7 @@ def check() -> None:
     tree = ElementTree.parse(ROOT / "sitemap.xml")
     ns = {"s": "http://www.sitemaps.org/schemas/sitemap/0.9"}
     urls = [node.text for node in tree.findall("s:url/s:loc", ns)]
-    assert len(urls) == 36 and len(set(urls)) == 36
-    assert len(ARTICLES) == 12
+    assert len(urls) == expected_public and len(set(urls)) == expected_public
     assert (ROOT / "robots.txt").read_text().find("sitemap.xml") >= 0
     print(f"PASS: {len(urls)} canonical pages, {len(ARTICLES)} bilingual guides, links, sitemap, tags")
 
