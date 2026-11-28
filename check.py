@@ -40,7 +40,7 @@ def local_target(href: str) -> Path | None:
 
 def check() -> None:
     pages = sorted(ROOT.rglob("*.html"))
-    assert len(pages) == 33, f"expected 32 public pages and 404, got {len(pages)}"
+    assert len(pages) == 37, f"expected 36 public pages and 404, got {len(pages)}"
     for file in pages:
         raw = file.read_text(encoding="utf-8")
         if file.name == "404.html":
@@ -59,7 +59,7 @@ def check() -> None:
             assert "pagead2.googlesyndication.com" not in raw
             assert "vijeron-ads.js" not in raw
         else:
-            assert "ca-pub-6180580801533680" in raw
+            assert "vijeron-ads.js" in raw
             assert raw.index("gtag('consent','default'") < raw.index("gtag('config'")
         for tag, attrs in page.tags:
             if tag not in ("a", "link", "script"):
@@ -72,8 +72,8 @@ def check() -> None:
     tree = ElementTree.parse(ROOT / "sitemap.xml")
     ns = {"s": "http://www.sitemaps.org/schemas/sitemap/0.9"}
     urls = [node.text for node in tree.findall("s:url/s:loc", ns)]
-    assert len(urls) == 32 and len(set(urls)) == 32
-    assert len(ARTICLES) == 10
+    assert len(urls) == 36 and len(set(urls)) == 36
+    assert len(ARTICLES) == 12
     assert (ROOT / "robots.txt").read_text().find("sitemap.xml") >= 0
     print(f"PASS: {len(urls)} canonical pages, {len(ARTICLES)} bilingual guides, links, sitemap, tags")
 

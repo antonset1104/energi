@@ -289,6 +289,33 @@ ARTICLES = [
     },
 ]
 
+ARTICLES.append({
+    "slug": "bandingkan-jadwal-pemakaian",
+    "id": {
+        "title": "Bandingkan dua jadwal pemakaian perangkat",
+        "summary": "Gunakan watt dan durasi untuk memperkirakan selisih kWh, lalu uji apakah perubahan jadwal benar-benar terjadi.",
+        "sections": [
+            ("Tetapkan layanan yang sama", "Tuliskan perangkat, fungsi yang harus dipenuhi, dan periode perbandingan. Jadwal A dan B harus mencakup kebutuhan yang sebanding; mematikan alat yang diperlukan bukan penghematan dengan layanan setara. Jika daya berubah selama siklus, gunakan kWh terukur untuk tiap jadwal, bukan satu angka watt pada label."),
+            ("Hitung tiap jadwal", "Untuk daya yang relatif tetap, kWh = watt × jam per hari × jumlah hari ÷ 1.000. Hitung A dan B secara terpisah, lalu kurangkan untuk memperoleh selisih kWh. Perkiraan biaya energi adalah selisih kWh dikalikan tarif yang Anda masukkan; biaya tetap, pajak, dan tarif bertingkat memerlukan pemeriksaan tagihan tersendiri."),
+            ("Periksa hasil nyata", "Catat tanggal perubahan dan bacaan kWh sebelum serta sesudah pada periode yang sebanding. Perubahan cuaca, jumlah penghuni, atau penggunaan alat lain dapat memengaruhi meter rumah. Jika memungkinkan, ukur perangkat itu sendiri. Jangan menyebut selisih hitungan sebagai penghematan yang sudah terjadi sebelum ada pengukuran."),
+        ],
+        "example": "Contoh ilustratif: alat stabil 40 W dipakai 5 jam per hari selama 30 hari pada jadwal A: 6 kWh. Jadwal B 3 jam per hari selama 30 hari: 3,6 kWh. Selisih perkiraan 2,4 kWh untuk 30 hari, jika kebutuhan yang sama tetap terpenuhi.",
+        "pitfall": "Jangan mengekstrapolasi selisih 30 hari menjadi penghematan tahunan tanpa memeriksa musim dan perubahan kebiasaan.",
+    },
+    "en": {
+        "title": "Compare two appliance use schedules",
+        "summary": "Use power and duration to estimate a kWh difference, then test whether the schedule change actually happened.",
+        "sections": [
+            ("Keep the service comparable", "Record the appliance, the task it must perform and the comparison period. Schedules A and B should meet comparable needs; switching off an essential device is not an equivalent-service saving. If power changes during a cycle, use measured kWh for each schedule rather than one label wattage."),
+            ("Calculate each schedule", "For a reasonably steady load, kWh equals watts times hours per day times days divided by 1,000. Calculate A and B separately, then subtract for the kWh difference. An energy-cost estimate multiplies that difference by your input rate; fixed fees, taxes and tiered rates need a separate bill check."),
+            ("Check what happened", "Record the change date and kWh readings before and after across comparable periods. Weather, occupancy and other appliances can affect the whole-home meter. Measure the appliance directly when possible. Do not describe a calculated difference as a realised saving before measuring it."),
+        ],
+        "example": "Illustration: a steady 40 W device runs 5 hours a day for 30 days on schedule A, using 6 kWh. Schedule B runs 3 hours a day for 30 days, using 3.6 kWh. The estimated difference is 2.4 kWh over 30 days if the same needs are still met.",
+        "pitfall": "Do not extend a 30-day difference into a guaranteed annual saving without checking seasons and changing habits.",
+    },
+    "sources": ["eia", "efficiency"],
+})
+
 SOURCES = {
     "eia": ("U.S. Energy Information Administration — Measuring electricity", "https://www.eia.gov/energyexplained/electricity/measuring-electricity.php"),
     "nist": ("NIST — Conversion factors for energy units", "https://www.nist.gov/pml/special-publication-811/nist-guide-si-appendix-b-conversion-factors/nist-guide-si-appendix-b9"),
