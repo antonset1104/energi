@@ -60,7 +60,7 @@ def check() -> None:
             assert "pagead2.googlesyndication.com" not in raw
             assert "vijeron-ads.js" not in raw
         else:
-            assert "vijeron-ads.js" in raw
+            assert "vijeron-ads.js" not in raw
             assert raw.index("gtag('consent','default'") < raw.index("gtag('config'")
         for tag, attrs in page.tags:
             if tag not in ("a", "link", "script"):
